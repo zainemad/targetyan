@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#060814">
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="assets/img/banner-mobile-600.webp 600w, assets/img/banner-mobile-900.webp 900w, assets/img/banner-mobile-1350.webp 1350w" imagesizes="100vw">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="assets/christmas/hero-mobile-600.webp?v=7 600w, assets/christmas/hero-mobile-900.webp?v=7 900w, assets/christmas/hero-mobile-1150.webp?v=7 1150w" imagesizes="100vw">
 <link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__tgMotion)document.documentElement.classList.add("no-motion")},3000)</script>
@@ -226,6 +226,7 @@ footer{background:var(--bg);border-top:1px solid rgba(25,230,210,.09);padding:24
 .t-more{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0 10px;border:1px solid rgba(25,230,210,.24);border-radius:100px;padding:8px 16px;font-size:11px;letter-spacing:.6px;color:var(--g);text-decoration:none;font-weight:500;transition:background .3s,border-color .3s;}.t-more:hover{background:rgba(25,230,210,.08);border-color:rgba(25,230,210,.5);}
 </style>
 <link rel="stylesheet" href="assets/polish.css">
+<link rel="stylesheet" href="assets/christmas/xmas.css?v=7">
 </head>
 <body>
 <div id="scroll-bar"></div>
@@ -235,10 +236,11 @@ footer{background:var(--bg);border-top:1px solid rgba(25,230,210,.09);padding:24
 </nav>
 
 <div class="hero" id="home">
-  <picture class="hero-bg"><source type="image/webp" srcset="assets/img/banner-mobile-600.webp 600w, assets/img/banner-mobile-900.webp 900w, assets/img/banner-mobile-1350.webp 1350w" sizes="100vw"><img src="banner-mobile.jpg" alt="" width="3360" height="1248" fetchpriority="high" decoding="async"></picture>
+  <picture class="hero-bg"><source type="image/webp" srcset="assets/christmas/hero-mobile-600.webp?v=7 600w, assets/christmas/hero-mobile-900.webp?v=7 900w, assets/christmas/hero-mobile-1150.webp?v=7 1150w" sizes="100vw"><img src="assets/christmas/hero-mobile-900.webp?v=7" alt="" width="900" height="1134" fetchpriority="high" decoding="async"></picture>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <h1>Dominate.<br><em>Convert.</em><br>Scale.</h1>
+    <div class="xm-pill"><i></i>Merry Christmas from Targetyan<i></i></div>
+    <h1>Dominate.<br><em>Convert.</em><br><span class="x3">Scale.</span></h1>
     <p class="hero-sub">Stick in Your Target Audience's Mind</p>
     <div class="hero-ctas">
       <a href="https://wa.me/201208475556" target="_blank" class="btn-gold">Book via WhatsApp</a>
@@ -387,7 +389,7 @@ footer{background:var(--bg);border-top:1px solid rgba(25,230,210,.09);padding:24
     <div class="sec-tag">Newsletter</div>
     <h2 class="sec-h">Join the list.<br><em>Get 10% off.</em></h2>
     <p class="nl-sub">Subscribe to the Targetyan newsletter for growth tips, offers and 10% off.</p>
-    <form class="nl-form" id="nl-form" novalidate data-endpoint="https://formsubmit.co/ajax/targatyan@gmail.com" data-subject="Targetyan newsletter signup (10% off)" data-invalid="Please enter a valid email address." data-sending="Signing you up…" data-ok="You're in! We'll email you your 10% discount details." data-err="Something went wrong. Please try again or email targatyan@gmail.com.">
+    <form class="nl-form" id="nl-form" novalidate data-endpoint="/api/newsletter" data-subject="Targetyan newsletter signup (10% off)" data-invalid="Please enter a valid email address." data-sending="Signing you up…" data-ok="You're in! We'll email you your 10% discount details." data-err="Something went wrong. Please try again or email targatyan@gmail.com.">
       <label class="sr-only" for="nl-email">Email address</label>
       <input id="nl-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -421,5 +423,6 @@ footer{background:var(--bg);border-top:1px solid rgba(25,230,210,.09);padding:24
 
 <script src="assets/motion-site.js" defer></script>
 <script src="assets/polish.js" defer></script>
+<script src="assets/christmas/xmas.js?v=7" defer></script>
 </body>
 </html>

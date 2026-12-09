@@ -10,8 +10,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#060814">
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width:768px)" imagesrcset="assets/img/banner-mobile-600.webp 600w, assets/img/banner-mobile-900.webp 900w, assets/img/banner-mobile-1350.webp 1350w" imagesizes="100vw">
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width:769px)" imagesrcset="assets/img/banner-1920.webp 1920w, assets/img/banner-2560.webp 2560w, assets/img/banner-3360.webp 3360w, assets/img/banner-4620.webp 4620w" imagesizes="max(100vw, 269vh)">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width:768px)" imagesrcset="assets/christmas/hero-mobile-600.webp?v=7 600w, assets/christmas/hero-mobile-900.webp?v=7 900w, assets/christmas/hero-mobile-1150.webp?v=7 1150w" imagesizes="100vw">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width:769px)" imagesrcset="assets/christmas/hero-1280.webp?v=7 1280w, assets/christmas/hero-1920.webp?v=7 1920w, assets/christmas/hero-2576.webp?v=7 2500w" imagesizes="max(100vw, 178vh)">
 <link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__tgMotion)document.documentElement.classList.add("no-motion")},3000)</script>
@@ -565,6 +565,7 @@ footer{
 .t-more{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0 10px;border:1px solid rgba(25,230,210,.24);border-radius:100px;padding:8px 16px;font-size:11px;letter-spacing:.6px;color:var(--g);text-decoration:none;font-weight:500;transition:background .3s,border-color .3s;}.t-more:hover{background:rgba(25,230,210,.08);border-color:rgba(25,230,210,.5);}
 </style>
 <link rel="stylesheet" href="assets/polish.css">
+<link rel="stylesheet" href="assets/christmas/xmas.css?v=7">
 </head>
 <body>
 
@@ -583,11 +584,12 @@ footer{
 </nav>
 
 <div class="hero" id="home">
-  <picture><source media="(max-width:768px)" type="image/webp" srcset="assets/img/banner-mobile-600.webp 600w, assets/img/banner-mobile-900.webp 900w, assets/img/banner-mobile-1350.webp 1350w" sizes="100vw"><source type="image/webp" srcset="assets/img/banner-1920.webp 1920w, assets/img/banner-2560.webp 2560w, assets/img/banner-3360.webp 3360w, assets/img/banner-4620.webp 4620w" sizes="max(100vw, 269vh)"><img class="hero-banner" src="banner.jpg" alt="" width="3360" height="1248" fetchpriority="high" decoding="async"></picture>
+  <picture><source media="(max-width:768px)" type="image/webp" srcset="assets/christmas/hero-mobile-600.webp?v=7 600w, assets/christmas/hero-mobile-900.webp?v=7 900w, assets/christmas/hero-mobile-1150.webp?v=7 1150w" sizes="100vw"><source type="image/webp" srcset="assets/christmas/hero-1280.webp?v=7 1280w, assets/christmas/hero-1920.webp?v=7 1920w, assets/christmas/hero-2576.webp?v=7 2500w" sizes="max(100vw, 178vh)"><img class="hero-banner" src="assets/christmas/hero-fallback.jpg?v=7" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
   <div class="hero-left"></div>
   <div class="hero-vignette"></div>
   <div class="hero-content">
-    <h1>سيطر.<br><em>حوّل.</em><br>وسّع.</h1>
+    <div class="xm-pill"><i></i>كريسماس سعيد من تارجتيان<i></i></div>
+    <h1>سيطر.<br><em>حوّل.</em><br><span class="x3">وسّع.</span></h1>
     <p class="hero-sub">ارسخ في عقل جمهورك المستهدف</p>
     <div class="hero-ctas">
       <a href="https://wa.me/201208475556" target="_blank" class="btn-gold">احجز عبر واتساب</a>
@@ -795,7 +797,7 @@ footer{
     <div class="sec-tag">النشرة البريدية</div>
     <h2 class="sec-h">انضم للقائمة.<br><em>واحصل على خصم 10%.</em></h2>
     <p class="nl-sub">اشترك في نشرة تارجتيان لنصائح النمو والعروض وخصم 10%.</p>
-    <form class="nl-form" id="nl-form" novalidate data-endpoint="https://formsubmit.co/ajax/targatyan@gmail.com" data-subject="Targetyan newsletter signup (10% off)" data-invalid="Please enter a valid email address." data-sending="Signing you up…" data-ok="You're in! We'll email you your 10% discount details." data-err="Something went wrong. Please try again or email targatyan@gmail.com.">
+    <form class="nl-form" id="nl-form" novalidate data-endpoint="/api/newsletter" data-subject="Targetyan newsletter signup (10% off)" data-invalid="Please enter a valid email address." data-sending="Signing you up…" data-ok="You're in! We'll email you your 10% discount details." data-err="Something went wrong. Please try again or email targatyan@gmail.com.">
       <label class="sr-only" for="nl-email">البريد الإلكتروني</label>
       <input id="nl-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="بريدك الإلكتروني" required>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -836,5 +838,6 @@ footer{
 
 <script src="assets/motion-site.js" defer></script>
 <script src="assets/polish.js" defer></script>
+<script src="assets/christmas/xmas.js?v=7" defer></script>
 </body>
 </html>

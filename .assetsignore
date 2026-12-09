@@ -1,0 +1,10 @@
+# Files that must NOT be published as part of the website
+wrangler.jsonc
+worker/
+src/
+SECURITY.md
+.assetsignore
+.gitignore
+node_modules/
+.wrangler/
+*.zip
